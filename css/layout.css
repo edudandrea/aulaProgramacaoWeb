@@ -1,0 +1,114 @@
+/* layout.css
+   Grid 12 colunas + estrutura global
+*/
+
+/* Sistema de grid 12 colunas */
+.grid {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(12, 1fr);
+}
+
+/* Col spans utilitários (col-1..col-12) */
+[class*="col-"]{ min-height: 1px; }
+.col-1{ grid-column: span 1; }
+.col-2{ grid-column: span 2; }
+.col-3{ grid-column: span 3; }
+.col-4{ grid-column: span 4; }
+.col-5{ grid-column: span 5; }
+.col-6{ grid-column: span 6; }
+.col-7{ grid-column: span 7; }
+.col-8{ grid-column: span 8; }
+.col-9{ grid-column: span 9; }
+.col-10{ grid-column: span 10; }
+.col-11{ grid-column: span 11; }
+.col-12{ grid-column: span 12; }
+
+/* Header com nav e submenu */
+.site-header{
+  background: linear-gradient(90deg,var(--primary-700),var(--primary-500));
+  color:var(--neutral-100);
+  position:sticky;
+  top:0;
+  z-index:50;
+  box-shadow: var(--shadow-sm);
+}
+.header-content{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:var(--space-3);
+  padding: calc(var(--space-2)/2) 0;
+}
+
+/* Logo */
+.logo{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-weight:600;
+  color:var(--neutral-100);
+  text-decoration:none;
+  font-size:var(--fs-lg);
+}
+
+/* Nav principal: usa flex, com dropdown */
+.main-nav ul{
+  list-style:none;
+  display:flex;
+  gap:var(--space-3);
+  align-items:center;
+}
+.main-nav a{
+  color:var(--neutral-100);
+  text-decoration:none;
+  padding:6px 8px;
+  border-radius:6px;
+  font-weight:500;
+}
+.main-nav a:focus,
+.main-nav a:hover{ background: rgba(255,255,255,0.06); outline:none; }
+
+/* dropdown (submenu) */
+.nav-item{ position:relative; }
+.nav-item .submenu{
+  position:absolute;
+  top:calc(100% + 8px);
+  left:0;
+  background:var(--neutral-100);
+  color:var(--text-900);
+  padding:var(--space-2);
+  border-radius:8px;
+  box-shadow: var(--shadow-md);
+  min-width:200px;
+  display:none;
+}
+.nav-item:focus-within .submenu,
+.nav-item:hover .submenu{ display:block; }
+
+/* menu-toggle (hamburguer) */
+.menu-toggle{
+  display:none;
+  background:none;
+  border:0;
+  color:var(--neutral-100);
+  font-size:1.5rem;
+  cursor:pointer;
+}
+
+/* HERO full-screen using grid for layout (left text, right CTA column) */
+.hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-5) 0;
+  background: linear-gradient(180deg, var(--primary-300) 0%, var(--primary-500) 100%);
+  color:var(--neutral-100);
+}
+.hero .hero-content{ grid-column: 1 / span 7; padding-right: var(--space-4); }
+.hero .hero-side{ grid-column: 9 / span 4; display:flex; align-items:center; justify-content:center; }
+
+/* Main sections default */
+main section { padding: var(--space-4) 0; }

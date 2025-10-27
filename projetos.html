@@ -1,61 +1,100 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Projetos — ONG Exemplo</title>
-<meta name="description" content="Conheça os projetos de voluntariado e como doar para a ONG Exemplo.">
-<link rel="stylesheet" href="css/styles.css">
-</head>
-<body>
-<header class="site-header">
-<div class="container">
-<a href="index.html" class="logo"><img src="assets/logos/logo.png" alt="Logo"></a>
-<nav aria-label="Menu principal">
-<ul class="main-nav">
-<li><a href="index.html">Início</a></li>
-<li><a href="projetos.html">Projetos</a></li>
-<li><a href="cadastro.html">Cadastro</a></li>
-</ul>
-</nav>
-</div>
-</header>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Projetos — ONG Exemplo</title>
+    <meta name="description" content="Conheça os projetos de voluntariado e como doar para a ONG Exemplo.">
 
+    <!-- Fonte e CSS modular -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+  </head>
 
-<main>
-<section class="projects container" aria-labelledby="projects-title">
-<h1 id="projects-title">Projetos Sociais</h1>
-<p>Veja algumas iniciativas que realizamos e como você pode ajudar.</p>
+  <body>
+    <!-- Header -->
+    <header class="site-header" role="banner">
+      <div class="container header-content">
+        <a href="index.html" class="logo">
+          <img src="assets/logos/logo.png" alt="Logo ONG Exemplo">
+        </a>
 
+        <button class="menu-toggle" aria-label="Abrir menu">&#9776;</button>
 
-<ul class="project-list">
-<li>
-<article class="project-card" aria-labelledby="p1-title">
-<img src="assets/images/projeto-1.jpg" alt="Atividade do Projeto 1">
-<h2 id="p1-title">Projeto Educação</h2>
-<p>Descrição curta do projeto, indicadores e chamada para voluntariado.</p>
-<a href="cadastro.html" class="btn">Quero participar</a>
-</article>
-</li>
-</ul>
-</section>
+        <nav class="main-nav" aria-label="Menu principal">
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="projetos.html" class="active">Projetos</a></li>
+            <li><a href="cadastro.html">Cadastro</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
+    <!-- Main -->
+    <main>
+      <section class="projects container" aria-labelledby="projects-title">
+        <h1 id="projects-title">Projetos Sociais</h1>
+        <p class="section-subtitle">Veja algumas iniciativas que realizamos e como você pode ajudar.</p>
 
-<aside class="donation container" aria-labelledby="donate-title">
-<h2 id="donate-title">Doe Agora</h2>
-<p>Contribua para manter os projetos. Doações seguras com comprovante.</p>
-<a class="btn" href="#">Fazer Doação</a>
-</aside>
-</main>
+        <ul class="project-list">
+          <!-- Card 1 -->
+          <li>
+            <article class="project-card" aria-labelledby="p1-title">
+              <img src="assets/images/projeto-1.jpg" alt="Atividade do Projeto Educação">
+              <div class="project-info">
+                <h2 id="p1-title">Projeto Educação</h2>
+                <p>Promove reforço escolar e acesso à tecnologia para jovens em vulnerabilidade.</p>
+                <a href="cadastro.html" class="btn">Quero participar</a>
+              </div>
+            </article>
+          </li>
 
+          <!-- Card 2 -->
+          <li>
+            <article class="project-card" aria-labelledby="p2-title">
+              <img src="assets/images/projeto-2.jpg" alt="Voluntários no Projeto Saúde e Bem-Estar">
+              <div class="project-info">
+                <h2 id="p2-title">Projeto Saúde e Bem-Estar</h2>
+                <p>Atendimento básico de saúde e apoio psicológico gratuito em comunidades.</p>
+                <a href="cadastro.html" class="btn">Quero ajudar</a>
+              </div>
+            </article>
+          </li>
 
-<footer class="site-footer">
-<div class="container">
-<p>&copy; <span id="year2"></span> ONG Exemplo.</p>
-</div>
-</footer>
+          <!-- Card 3 -->
+          <li>
+            <article class="project-card" aria-labelledby="p3-title">
+              <img src="assets/images/projeto-3.jpg" alt="Ação do Projeto Sustentabilidade">
+              <div class="project-info">
+                <h2 id="p3-title">Projeto Sustentabilidade</h2>
+                <p>Iniciativas de reciclagem e conscientização ambiental com escolas e empresas.</p>
+                <a href="cadastro.html" class="btn">Seja voluntário</a>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </section>
 
+      <!-- Seção de Doações -->
+      <aside class="donation container" aria-labelledby="donate-title">
+        <h2 id="donate-title">Doe Agora</h2>
+        <p>Contribua para manter os projetos ativos. Doações seguras e com comprovante digital.</p>
+        <a class="btn" href="#">Fazer Doação</a>
+      </aside>
+    </main>
 
-<script src="js/scripts.js"></script>
-</body>
+    <!-- Rodapé -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year2"></span> ONG Exemplo. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="js/scripts.js"></script>
+  </body>
 </html>

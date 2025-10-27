@@ -1,0 +1,46 @@
+/* responsive.css
+   Breakpoints (mobile-first):
+   - xs: up to 480
+   - sm: up to 768
+   - md: up to 992
+   - lg: up to 1200
+   - xl: up to 1440 (or larger)
+*/
+
+/* Base (mobile) */
+/* Ajustes: grid columns utilitários reduzidos no mobile */
+@media (max-width: 480px) {
+  .grid { grid-template-columns: repeat(4, 1fr); }
+  .hero .hero-content { grid-column: 1 / -1; }
+  .hero .hero-side { display:none; }
+  .main-nav ul { display:none; }
+  .menu-toggle{ display:block; }
+}
+
+/* Small tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+  .grid { grid-template-columns: repeat(8, 1fr); }
+  .hero .hero-content { grid-column: 1 / span 6; }
+  .hero .hero-side { grid-column: 7 / span 2; display:block; }
+}
+
+/* Medium (tablets landscape / small desktops) */
+@media (min-width: 769px) and (max-width: 992px) {
+  .grid { grid-template-columns: repeat(12, 1fr); }
+  .hero .hero-content { grid-column: 1 / span 8; }
+  .hero .hero-side { grid-column: 9 / span 4; display:flex; }
+}
+
+/* Large desktops */
+@media (min-width: 993px) and (max-width: 1200px) {
+  .grid { grid-template-columns: repeat(12, 1fr); }
+}
+
+/* Extra large */
+@media (min-width: 1201px) {
+  .grid { grid-template-columns: repeat(12, 1fr); }
+  .hero h1{ font-size: clamp(2rem, 3.2vw, 3.5rem); }
+}
+
+/* Show nav (when toggled) */
+.main-nav.show ul { display:flex !important; flex-direction:column; gap: var(--space-2); position:absolute; right:var(--space-2); top:64px; background:linear-gradient(180deg,var(--primary-700),var(--primary-500)); padding:var(--space-3); border-radius:8px; z-index:80; }

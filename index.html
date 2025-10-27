@@ -1,63 +1,86 @@
-<!doctype html>
-<li><a href="index.html">Início</a></li>
-<li><a href="projetos.html">Projetos</a></li>
-<li><a href="cadastros.html">Cadastro</a></li>
-<li><a href="#contato">Contato</a></li>
-</ul>
-</nav>
-</div>
-</header>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ONG Exemplo — Transformando realidades</title>
 
+  <!-- Fonte -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
 
-<main>
-<section class="hero" aria-labelledby="hero-title">
-<div class="container">
-<h1 id="hero-title">ONG Exemplo — Transformando realidades</h1>
-<p>Missão: promover inclusão social por meio de educação e cultura.</p>
-<a class="btn" href="projetos.html">Conheça nossos projetos</a>
-</div>
-</section>
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
 
+<body>
+  <!-- Cabeçalho -->
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="index.html" class="logo">ONG Exemplo</a>
+      <button class="menu-toggle" aria-label="Abrir menu">☰</button>
 
-<section class="about container" aria-labelledby="about-title">
-<h2 id="about-title">Quem somos</h2>
-<p>Breve texto sobre a ONG, histórico e conquistas.</p>
-</section>
+      <nav class="main-nav" role="navigation">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
+  <!-- Conteúdo principal -->
+  <main>
+    <!-- Seção principal -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">ONG Exemplo — Transformando realidades</h1>
+        <p>Missão: promover inclusão social por meio de educação e cultura.</p>
+        <a class="btn" href="projetos.html">Conheça nossos projetos</a>
+      </div>
+    </section>
 
-<section class="highlights container" aria-labelledby="impact-title">
-<h2 id="impact-title">Nossos Impactos</h2>
-<ul class="cards">
-<li>
-<article aria-labelledby="card1-title">
-<h3 id="card1-title">Projetos atendidos</h3>
-<p>120+ projetos realizados.</p>
-</article>
-</li>
-<li>
-<article aria-labelledby="card2-title">
-<h3 id="card2-title">Voluntários</h3>
-<p>Mais de 2.000 voluntários engajados.</p>
-</article>
-</li>
-</ul>
-</section>
+    <!-- Quem somos -->
+    <section class="about container" aria-labelledby="about-title">
+      <h2 id="about-title">Quem somos</h2>
+      <p>Somos uma organização sem fins lucrativos comprometida com a transformação social através da educação e da cultura. Atuamos em comunidades de baixa renda com projetos de capacitação, arte e cidadania.</p>
+    </section>
 
+    <!-- Impactos -->
+    <section class="highlights container" aria-labelledby="impact-title">
+      <h2 id="impact-title">Nossos Impactos</h2>
+      <ul class="cards">
+        <li>
+          <article aria-labelledby="card1-title">
+            <h3 id="card1-title">Projetos atendidos</h3>
+            <p>120+ projetos realizados.</p>
+          </article>
+        </li>
+        <li>
+          <article aria-labelledby="card2-title">
+            <h3 id="card2-title">Voluntários</h3>
+            <p>Mais de 2.000 voluntários engajados.</p>
+          </article>
+        </li>
+      </ul>
+    </section>
 
-<section id="contato" class="contact container" aria-labelledby="contact-title">
-<h2 id="contact-title">Contato</h2>
-<p>Email: contato@ongexemplo.org | Telefone: (11) 99999-9999</p>
-</section>
-</main>
+    <!-- Contato -->
+    <section id="contato" class="contact container" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contato</h2>
+      <p>Email: <a href="mailto:contato@ongexemplo.org">contato@ongexemplo.org</a> | Telefone: (11) 99999-9999</p>
+    </section>
+  </main>
 
-
-<footer class="site-footer" role="contentinfo">
-<div class="container">
-<p>&copy; <span id="year"></span> ONG Exemplo. Todos os direitos reservados.</p>
-</div>
-</footer>
-
-
-<script src="js/scripts.js"></script>
+  <!-- Rodapé -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; <span id="year"></span> ONG Exemplo. Todos os direitos reservados.</p>
+    </div>
+  </footer>  
 </body>
 </html>
