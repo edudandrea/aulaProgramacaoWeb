@@ -22,3 +22,7 @@ export function validarFormulario() {
     form.reset();
   });
 }
+
+document.getElementById('toggle-contrast').addEventListener('click', () => {
+  document.body.classList.toggle('high-contrast');
+});

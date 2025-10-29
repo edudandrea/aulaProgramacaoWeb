@@ -112,3 +112,23 @@
 
 /* Main sections default */
 main section { padding: var(--space-4) 0; }
+
+.high-contrast {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+.high-contrast a {
+  color: #00ffff !important;
+}
+
+.high-contrast header,
+.high-contrast footer {
+  background-color: #111 !important;
+}
+
+.high-contrast .btn {
+  background-color: #00ffff !important;
+  color: #000 !important;
+}
+

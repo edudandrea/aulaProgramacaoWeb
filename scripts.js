@@ -55,3 +55,27 @@ return v.slice(0,9);
 
 
 });
+
+document.getElementById('toggle-contrast').addEventListener('click', () => {
+  document.body.classList.toggle('high-contrast');
+});
+
+document.addEventListener('DOMContentLoaded', function () {
+  const contrastBtn = document.getElementById('toggle-contrast');
+  if (!contrastBtn) return;
+
+  // Aplica contraste salvo
+  if (localStorage.getItem('highContrast') === 'true') {
+    document.body.classList.add('high-contrast');
+    contrastBtn.setAttribute('aria-pressed', true);
+    contrastBtn.setAttribute('aria-label', 'Desativar modo alto contraste');
+  }
+
+  // Alterna contraste
+  contrastBtn.addEventListener('click', () => {
+    const isActive = document.body.classList.toggle('high-contrast');
+    contrastBtn.setAttribute('aria-pressed', isActive);
+    contrastBtn.setAttribute('aria-label', isActive ? 'Desativar modo alto contraste' : 'Ativar modo alto contraste');
+    localStorage.setItem('highContrast', isActive);
+  });
+});

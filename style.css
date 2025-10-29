@@ -17,3 +17,22 @@ body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Aria
 label{display:block;margin-top:.6rem}
 input,select,textarea{width:100%;padding:.6rem;border:1px solid #ddd;border-radius:4px}
 fieldset{border:1px solid #eee;padding:1rem;margin-bottom:1rem}
+
+.high-contrast {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+.high-contrast a {
+  color: #00ffff !important;
+}
+
+.high-contrast header,
+.high-contrast footer {
+  background-color: #111 !important;
+}
+
+.high-contrast .btn {
+  background-color: #00ffff !important;
+  color: #000 !important;
+}

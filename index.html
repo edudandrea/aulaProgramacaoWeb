@@ -16,22 +16,25 @@
 </head>
 
 <body>
+  
   <!-- Cabeçalho -->
-  <header class="site-header">
-    <div class="container header-content">
-      <a href="#home" class="logo">ONG Exemplo</a>
-      <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+  <header class="site-header" role="banner">
+  <div class="container header-content">
+    <a href="index.html" class="logo" aria-label="Página inicial da ONG Exemplo">ONG Exemplo</a>
 
-      <nav class="main-nav" role="navigation">
-        <ul>
-          <li><a href="#home">Início</a></li>
-          <li><a href="#projetos">Projetos</a></li>
-          <li><a href="#cadastro">Cadastro</a></li>
-          <li><a href="#contato">Contato</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+    <button class="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="main-nav">☰</button>
+
+    <nav id="main-nav" class="main-nav" role="navigation" aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <button id="toggle-contrast" aria-label="Ativar modo alto contraste">🌓 Modo Escuro</button>
+      </ul>      
+    </nav>
+  </div>  
+</header>
 
   <!-- Conteúdo dinâmico -->
   <main id="app"></main>
